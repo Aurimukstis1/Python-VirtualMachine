@@ -4,6 +4,8 @@ It can execute simple custom bytecode, write to memory, read from memory, execut
 All memory lives on stack, no heap implementation (yet)  
 Working Frame/Page allocation for processes. 
 
+<img width="1747" height="968" alt="python-vm-diagram" src="https://github.com/user-attachments/assets/730684fe-b16b-4ad7-83d7-08388eb5e629" />
+
 ---
 
 | Opcode | Instruction | Operands         |
